@@ -8,6 +8,6 @@
  <h1>My Skills</h1>
  <p align="center">
   <a href="https://github.com/RomanGulevatiy/skill-badges">
-    <img src="https://skillbadges.fly.dev/badges?b=ts,react,tailwind,nest,flutter,swift,next,postgresql,docker"/>
+    <img src="https://skillbadges.fly.dev/badges?b=ts,react,tailwind,nest,flutter,swift,next,postgresql,docker,laravel"/>
   </a>
 </p>
