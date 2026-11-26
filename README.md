@@ -5,4 +5,9 @@
     <img src="https://gitscore.live/api/badge/dafariski77?style=card" alt="GitScore for dafariski77" />
   </picture>
 </a>
-</div>
+ <h1>My Skills</h1>
+ <p align="center">
+  <a href="https://github.com/RomanGulevatiy/skill-badges">
+    <img src="https://skillbadges.fly.dev/badges?b=ts,react,tailwind,nest,flutter,swift,next,postgresql,docker"/>
+  </a>
+</p>
